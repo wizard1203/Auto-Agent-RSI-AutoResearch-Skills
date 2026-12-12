@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 调研与对照实验"
+  short_description: "受托在项目中消减影响路线选择的关键未知，设计最小实验，查找反例并交出有边界的结论。"
+  default_prompt: "用 $ma-research 确定影响这次选型的关键未知，用可复核证据区分备选方案。"

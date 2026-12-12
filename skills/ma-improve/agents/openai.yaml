@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 复盘与改进实验"
+  short_description: "多 Agent 项目出现重复失败、关键反例或里程碑时，设计有基线与回退条件的流程、工具或 Skill 改进试验。"
+  default_prompt: "用 $ma-improve 从这些失败记录提出一项可证伪的改进，用同预算对照设计验证和回退。"

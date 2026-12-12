@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 沟通、会议与汇报"
+  short_description: "为多 Agent 项目编制面向不同角色的汇报、会前材料、异步交接、阻塞通知或有行动项的纪要。"
+  default_prompt: "用 $ma-comms 从同一组证据生成给决策者和执行团队的进度消息。"

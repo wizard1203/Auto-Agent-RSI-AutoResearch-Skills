@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 独立验收与判定"
+  short_description: "依据已约定的版本、判据和证据要求对项目交付作正式复验、部分签收或拒收，说明可释放的范围。"
+  default_prompt: "用 $ma-verify 按原定验收条件复查这份交付，逐项说明证据、可接受范围与差距。"

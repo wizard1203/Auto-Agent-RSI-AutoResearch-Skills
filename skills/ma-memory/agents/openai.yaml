@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 项目记忆与检索"
+  short_description: "建立、压缩、检索或修订多 Agent 项目记忆。处理实际证据、版本冲突、记忆过期与跨会话接手。"
+  default_prompt: "用 $ma-memory 从现有记录恢复有效状态，检索能改变下一步的经验并标出冲突。"

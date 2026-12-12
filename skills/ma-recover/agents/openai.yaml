@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 故障恢复与接手"
+  short_description: "接管中断、超时、重复回传或长期无实质进展的 Agent 工作，确认真实运行、外部副作用与写入归属再恢复。"
+  default_prompt: "用 $ma-recover 检查在途任务、外部回执与旧写入，接续可安全恢复的工作。"

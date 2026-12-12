@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 同行评审与反例"
+  short_description: "受托对项目方案、实现或分析做同行质疑，定位会改变判断的反例、影响范围与低成本修复。"
+  default_prompt: "用 $ma-review 审查这个候选版本，给出能复现的高影响问题与剩余未知。"

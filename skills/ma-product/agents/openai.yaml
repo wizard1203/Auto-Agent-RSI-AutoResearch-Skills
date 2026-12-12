@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 用户需求与范围"
+  short_description: "把待开发产品或多 Agent 项目的模糊业务目标变成有基线、例外、用户验收和范围边界的需求。"
+  default_prompt: "用 $ma-product 把这个用户场景整理成可验收的范围，附上反例和实际使用指标。"

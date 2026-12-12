@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 项目组合与投入取舍"
+  short_description: "在多 Agent 项目立项、项目间资源竞争、继续投入或止损决策时，核算机会成本，形成面向授权人的选择。"
+  default_prompt: "用 $ma-portfolio 比较这几项候选项目的用户价值、投入、退出条件和资源冲突。"

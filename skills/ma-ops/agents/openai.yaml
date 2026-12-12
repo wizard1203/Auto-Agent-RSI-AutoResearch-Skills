@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 试点运营与反馈"
+  short_description: "项目试点或交付后，核对真实用户效果、人工兜底负担、服务异常和后续维护责任。"
+  default_prompt: "用 $ma-ops 核算试点真实收益、覆盖范围与异常，给出继续、调整或回退依据。"

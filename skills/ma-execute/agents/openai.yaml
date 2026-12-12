@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 执行与交付"
+  short_description: "接到多 Agent 项目的具体工作包，按授权、输入版本和验收项独立执行、排障、自检并回传结果。"
+  default_prompt: "用 $ma-execute 按这份任务约定执行，返回可复核的实际产物和逐项证据。"

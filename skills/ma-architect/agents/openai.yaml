@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 架构与接口设计"
+  short_description: "项目的多个模块要协同实现时，设计版本化接口、写入隔离、兼容策略、最短贯通路线和回退。"
+  default_prompt: "用 $ma-architect 确定这两条工作线的接口、边界样例及最短集成验证。"

@@ -1,0 +1,5 @@
+{"project":"demo","id":"K1","revision":1,"status":"validated","version":"export-v2","summary":"导出零值使用数值列，同时核对空值。","expires":"2027-03-01","needs_recheck":false,"tags":["导出","零值"],"evidence":"example/K1","source_event":"E-K1"}
+{"project":"demo","id":"K2","revision":1,"status":"candidate","version":"export-v2","summary":"增加空值与零值对照也许可以降低漏检。","expires":"2027-03-01","needs_recheck":false,"tags":["导出","零值"],"evidence":"example/K2","source_event":"E-K2"}
+{"project":"demo","id":"K3","revision":1,"status":"validated","version":"export-v1","summary":"旧版导出可能吞掉零值，先查版本。","expires":"2026-11-01","needs_recheck":true,"tags":["导出","零值"],"evidence":"example/K3","source_event":"E-K3"}
+{"project":"demo","id":"K4","revision":1,"status":"validated","version":"export-v2","summary":"零值样例应当手工核对。","expires":"2027-03-01","needs_recheck":false,"tags":["导出","零值"],"evidence":"example/K4","source_event":"E-K4"}
+{"project":"demo","id":"K4","revision":2,"status":"retired","version":"export-v2","summary":"已废止。","expires":"2027-03-01","needs_recheck":true,"tags":["导出","零值"],"evidence":"example/K4","source_event":"E-K4"}

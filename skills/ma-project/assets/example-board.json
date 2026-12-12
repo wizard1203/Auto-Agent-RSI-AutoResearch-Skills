@@ -1,0 +1,135 @@
+{
+  "goal": "科研工具的接口联调与独立验收（演示）",
+  "free_slots": 2,
+  "reserved_writes": [],
+  "tasks": [
+    {
+      "id": "A",
+      "owner": "tools",
+      "verifier": "qa",
+      "independent": true,
+      "phase": "submitted",
+      "run_id": "A1",
+      "contract_revision": "c1",
+      "artifact": "api-v2",
+      "checks": [
+        "schema",
+        "accuracy"
+      ],
+      "deps": [],
+      "writes": [
+        "api"
+      ],
+      "next": "验证实际计算精度",
+      "review": {
+        "by": "qa",
+        "run_id": "A1",
+        "contract_revision": "c1",
+        "artifact": "api-v2",
+        "items": {
+          "schema": {
+            "verdict": "verified",
+            "evidence": "演示记录 E1，接口样例重读一致"
+          }
+        }
+      }
+    },
+    {
+      "id": "B",
+      "owner": "data",
+      "verifier": "qa",
+      "independent": true,
+      "phase": "submitted",
+      "run_id": "B1",
+      "contract_revision": "c1",
+      "artifact": "data-v1",
+      "checks": [
+        "rows"
+      ],
+      "deps": [],
+      "writes": [
+        "data"
+      ],
+      "next": "保留失败样例并返工",
+      "review": {
+        "by": "qa",
+        "run_id": "B1",
+        "contract_revision": "c1",
+        "artifact": "data-v1",
+        "items": {
+          "rows": {
+            "verdict": "failed",
+            "evidence": "演示记录 E2，预期 20 行，实际 19 行"
+          }
+        }
+      }
+    },
+    {
+      "id": "C",
+      "owner": "client",
+      "verifier": "qa",
+      "phase": "queued",
+      "contract_revision": "c1",
+      "checks": [
+        "parse"
+      ],
+      "deps": [
+        {
+          "task": "A",
+          "artifact": "api-v2",
+          "checks": [
+            "schema"
+          ],
+          "contract_revision": "c1",
+          "run_id": "A1"
+        }
+      ],
+      "writes": [
+        "client"
+      ],
+      "next": "按 api-v2 读取样例"
+    },
+    {
+      "id": "D",
+      "owner": "integration",
+      "verifier": "qa",
+      "phase": "queued",
+      "contract_revision": "c1",
+      "checks": [
+        "end-to-end"
+      ],
+      "deps": [
+        {
+          "task": "A",
+          "artifact": "api-v2",
+          "checks": [
+            "schema",
+            "accuracy"
+          ],
+          "contract_revision": "c1",
+          "run_id": "A1"
+        },
+        {
+          "task": "B",
+          "artifact": "data-v1",
+          "checks": [
+            "rows"
+          ],
+          "contract_revision": "c1"
+        },
+        {
+          "task": "C",
+          "artifact": "client-v1",
+          "checks": [
+            "parse"
+          ],
+          "contract_revision": "c1"
+        }
+      ],
+      "writes": [
+        "bundle"
+      ],
+      "next": "核对版本，等待组合验收"
+    }
+  ]
+}

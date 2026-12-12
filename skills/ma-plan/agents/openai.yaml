@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 里程碑与依赖规划"
+  short_description: "为项目编制或调整可执行的里程碑、依赖图、派工约定和资源预算，识别当前能启动的工作。"
+  default_prompt: "用 $ma-plan 按可检查成果重排里程碑，给出依赖和第一批可以派发的任务。"

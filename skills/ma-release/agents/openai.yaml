@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 集成与发布交接"
+  short_description: "在多 Agent 项目中集成已验收产物、核查实际放行授权、发布回执、回退和接收方交接。"
+  default_prompt: "用 $ma-release 核实候选版本的集成状态与现有授权，完成授权内的交付和交接。"

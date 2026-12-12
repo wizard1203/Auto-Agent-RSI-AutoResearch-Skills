@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 项目与 Agent 考核"
+  short_description: "从项目任务记录评估业务价值、岗位贡献、Agent 验收率、人工介入、资源成本及恢复表现。"
+  default_prompt: "用 $ma-evaluate 按固定窗口计算本批次的验收、介入和成本指标并解释缺失数据。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 分歧、授权与变更"
+  short_description: "项目发生事实争议、跨线取舍、范围或预算变化时，定位决策权，记录生效版本并重算受影响的工作。"
+  default_prompt: "用 $ma-decide 区分事实争议和业务取舍，推进授权内的决定并列出复验范围。"

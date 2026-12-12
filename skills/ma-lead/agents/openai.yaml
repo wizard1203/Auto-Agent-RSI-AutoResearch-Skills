@@ -1,0 +1,4 @@
+interface:
+  display_name: "多 Agent · 工作线与人员协调"
+  short_description: "在多 Agent 项目中担任一条工作线的负责人，处理线内拆分、容量冲突、人员支持、局部集成与上报。"
+  default_prompt: "用 $ma-lead 接管这条工作线，核定输入与容量，推进到可供项目集成的交付。"
